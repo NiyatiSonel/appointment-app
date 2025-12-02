@@ -1,0 +1,45 @@
+.specialities-section {
+  padding: 4rem 2rem;
+  background-color: var(--specialities-bg);
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.specialities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.speciality-card {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px var(--card-shadow);
+  transition: all 0.3s;
+  border-top: 4px solid var(--card-border);
+}
+
+.speciality-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px var(--card-shadow);
+}
+
+.speciality-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.speciality-card p {
+    color: var(--text-color);
+    opacity: 0.8;
+}
+

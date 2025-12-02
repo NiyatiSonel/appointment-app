@@ -1,0 +1,153 @@
+.doctors-page {
+  padding: 0; /* Remove internal padding */
+  width: 100%; /* Take full width */
+  margin: 0; /* Remove auto margins */
+  background-color: var(--card-bg);
+  border-radius: 0; /* Remove border-radius for full width */
+  box-shadow: none; /* Remove box-shadow */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.doctors-page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--text-color);
+  margin-bottom: 2rem;
+  /* Removed border-bottom and padding-bottom */
+}
+
+.doctors-content-wrapper {
+  display: flex;
+  flex-direction: column; /* Default to column on small screens */
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .doctors-content-wrapper {
+    flex-direction: row; /* Row layout on larger screens */
+  }
+}
+
+.filter-panel {
+  width: 100%; /* Full width on small screens */
+  padding: 20px;
+  border-bottom: 1px solid var(--input-border); /* Line below filter on small screens */
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .filter-panel {
+    width: 250px;
+    border-right: 1px solid var(--input-border); /* Line to the right on larger screens */
+    border-bottom: none;
+    margin-bottom: 0;
+    flex-shrink: 0; /* Prevent shrinking */
+  }
+}
+
+
+.filter-panel h3 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.filter-group {
+  margin-bottom: 15px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-color);
+}
+
+.filter-group input {
+  width: calc(100% - 16px); /* Adjust for padding */
+  padding: 8px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+}
+
+.doctors-list {
+  flex: 1;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr; /* One card per row */
+  gap: 20px;
+}
+
+.doctor-card {
+  display: flex;
+  flex-direction: row; /* Horizontal layout */
+  align-items: center; /* Vertically align content */
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px var(--card-shadow);
+  background-color: var(--background-color);
+  transition: transform 0.2s ease-in-out;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-card-image {
+  width: 200px; /* Fixed width for the image */
+  height: 100%; /* Take full height of the card */
+  flex-shrink: 0; /* Prevent image from shrinking */
+  overflow: hidden;
+}
+
+.doctor-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.doctor-card-details {
+  padding: 15px;
+  flex: 1; /* Take remaining space */
+  display: flex; /* Make it a flex container */
+  flex-direction: row; /* Arrange items in a row */
+  justify-content: space-between; /* Space out items */
+  align-items: center; /* Vertically center items */
+}
+
+/* Inner content wrapper for doctor details */
+.doctor-details-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.doctor-card-details h3 {
+  margin-top: 0;
+  color: var(--text-color);
+  font-size: 1.5rem;
+}
+
+.doctor-card-details p {
+  color: var(--text-color-light);
+  margin-bottom: 5px;
+}
+
+.doctor-card-details .btn {
+  background-color: var(--btn-primary-bg);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem; /* Adjusted padding for better fit */
+  border-radius: 50px;
+  cursor: pointer;
+  margin-left: auto; /* Push button to the right */
+  width: fit-content; /* Allow button to take natural width */
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.doctor-card-details .btn:hover {
+  background-color: var(--btn-primary-hover-bg);
+}

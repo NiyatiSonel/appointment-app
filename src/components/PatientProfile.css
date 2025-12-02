@@ -1,0 +1,115 @@
+.profile-container {
+    padding: 2rem;
+    width: 100%;
+    max-width: 90%; /* Responsive width */
+    margin: 2rem auto;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px var(--card-shadow);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+@media (min-width: 1200px) {
+    .profile-container {
+        max-width: 1200px; /* Constrain max width on very large screens */
+    }
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--input-border);
+    padding-bottom: 1rem;
+}
+
+.profile-header h1 {
+    font-size: 2.5rem;
+    color: var(--text-color);
+}
+
+.profile-section.patient-details {
+    text-align: center;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    text-align: left; /* Keep text left-aligned within the grid */
+}
+
+.details-grid p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.profile-action-btn {
+  width: 100%;
+  max-width: 300px; /* Increased max-width further */
+  padding: 0.75rem; /* Consistent padding */
+  margin: 20px auto; /* Consistent margin */
+}
+
+.book-appointment-btn {
+  /* Inherits most styles from btn and profile-action-btn */
+  /* Keep specific background, color, border, border-radius, cursor, font-size, transition */
+  background-color: var(--btn-primary-bg);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.book-appointment-btn:hover {
+  background-color: var(--btn-primary-hover-bg);
+}
+
+.upcoming-appointments {
+  margin-top: 20px;
+}
+
+.appointments-list .appointment-card {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--btn-primary-bg);
+}
+
+.appointment-card h3 {
+    margin-top: 0;
+    color: var(--text-color);
+}
+
+.appointment-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.reschedule-btn {
+    background-color: var(--btn-secondary-bg);
+    color: var(--btn-secondary-color);
+    border: 1px solid var(--btn-secondary-border);
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+}
+
+.cancel-btn {
+    background-color: #dc3545; /* Red for cancel/delete actions */
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid var(--btn-primary-bg);
+}

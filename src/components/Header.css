@@ -1,0 +1,73 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--header-bg);
+  border-bottom: 1px solid var(--input-border);
+  box-shadow: 0 2px 4px var(--header-shadow);
+  transition: background-color 0.3s;
+}
+
+.header-right {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 50px; /* Make buttons round */
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+  text-decoration: none; /* Remove underline */
+}
+
+.login-btn {
+  background-color: var(--btn-primary-bg);
+  color: white;
+}
+
+.login-btn:hover {
+  background-color: var(--btn-primary-hover-bg);
+}
+
+.nav-btn {
+  background-color: transparent;
+  color: var(--text-color);
+  border: 1px solid var(--btn-secondary-border);
+  text-decoration: none; /* Remove underline */
+}
+
+.nav-btn:hover {
+  background-color: var(--btn-secondary-hover-bg);
+}
+
+.theme-btn {
+  background-color: var(--btn-secondary-bg);
+  color: var(--btn-secondary-color);
+  border: 1px solid var(--btn-secondary-border);
+}
+
+.theme-btn:hover {
+  background-color: var(--btn-secondary-hover-bg);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none; /* Remove underline */
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.logo-img {
+  height: 50px;
+}

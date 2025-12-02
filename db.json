@@ -1,0 +1,136 @@
+{
+  "patients": [
+    {
+      "name": "Jenny Carol",
+      "email": "sample1@gmail.com",
+      "gender": "female",
+      "age": "20",
+      "contact": "9999999999",
+      "password": "abc"
+    },
+    {
+      "name": "Alice Smith",
+      "email": "alice@example.com",
+      "gender": "female",
+      "age": "28",
+      "contact": "1112223333",
+      "password": "password"
+    },
+    {
+      "name": "Bob Johnson",
+      "email": "bob@example.com",
+      "gender": "male",
+      "age": "35",
+      "contact": "4445556666",
+      "password": "password"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "James Brown",
+      "email": "sample2@gmail.com",
+      "gender": "male",
+      "age": "40",
+      "qualification": "MBBS",
+      "specialization": "Pediatrician",
+      "experience": "15",
+      "hospitalAffiliation": "AIIMS",
+      "password": "123"
+    },
+    {
+      "name": "Harry Gray",
+      "email": "sample3@gmail.com",
+      "gender": "male",
+      "age": "35",
+      "qualification": "MBBS",
+      "specialization": "Pediatrician",
+      "experience": "5",
+      "hospitalAffiliation": "AIIMS",
+      "password": "456",
+      "image": "1764590971063-doctorHarry.jpg"
+    },
+    {
+      "name": "Emily White",
+      "email": "emily@example.com",
+      "gender": "female",
+      "age": "45",
+      "qualification": "MD",
+      "specialization": "Cardiologist",
+      "experience": "20",
+      "hospitalAffiliation": "City Hospital",
+      "password": "docpassword",
+      "image": "doctor-emily.jpg"
+    },
+    {
+      "name": "John Davis",
+      "email": "john@example.com",
+      "gender": "male",
+      "age": "50",
+      "qualification": "MBBS, FRCS",
+      "specialization": "Orthopedic Surgeon",
+      "experience": "25",
+      "hospitalAffiliation": "General Hospital",
+      "password": "docpassword",
+      "image": "doctor-john.jpg"
+    },
+    {
+      "name": "Smith ",
+      "email": "smith@example.com",
+      "gender": "male",
+      "age": "50",
+      "qualification": "MBBS, FRCS",
+      "specialization": "Cardiologist",
+      "experience": "25",
+      "hospitalAffiliation": "General Hospital",
+      "password": "docpassword",
+      "image": "doctor-john.jpg"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 5,
+      "patientEmail": "sample1@gmail.com",
+      "doctorEmail": "sample2@gmail.com",
+      "doctorName": "James Brown",
+      "speciality": "Pediatrician",
+      "date": "2026-01-27",
+      "time": "11:00 AM"
+    },
+    {
+      "id": 6,
+      "patientEmail": "alice@example.com",
+      "doctorEmail": "sample3@gmail.com",
+      "doctorName": "Harry Gray",
+      "speciality": "Pediatrician",
+      "date": "2025-12-25",
+      "time": "11:00 AM"
+    },
+    {
+      "id": 7,
+      "patientEmail": "bob@example.com",
+      "doctorEmail": "sample3@gmail.com",
+      "doctorName": "Harry Gray",
+      "speciality": "Pediatrician",
+      "date": "2025-12-25",
+      "time": "10:00 AM"
+    },
+    {
+      "id": 8,
+      "patientEmail": "sample1@gmail.com",
+      "doctorEmail": "john@example.com",
+      "doctorName": "Dr. John Davis",
+      "speciality": "Orthopedic Surgeon",
+      "date": "2025-12-19",
+      "time": "02:00 PM"
+    },
+    {
+      "id": 9,
+      "patientEmail": "alice@example.com",
+      "doctorEmail": "sample2@gmail.com",
+      "doctorName": "James Brown",
+      "speciality": "Pediatrician",
+      "date": "2025-12-31",
+      "time": "10:00 AM"
+    }
+  ]
+}

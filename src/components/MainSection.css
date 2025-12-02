@@ -1,0 +1,33 @@
+.main-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem; /* Increased padding */
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.tagline {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.book-btn {
+  background-color: var(--btn-primary-bg);
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 50px; /* Make the button round */
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.book-btn:hover {
+    background-color: var(--btn-primary-hover-bg);
+}
